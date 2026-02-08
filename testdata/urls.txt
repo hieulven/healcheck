@@ -1,0 +1,6 @@
+# Sample URLs for testing
+https://httpbin.org/status/200
+https://httpbin.org/status/500
+httpbin.org/delay/1
+not a valid url
+https://thisdomaindoesnotexist12345.com
